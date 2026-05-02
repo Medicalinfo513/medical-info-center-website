@@ -611,11 +611,7 @@ function BookAppointment({ onComplete, user, profile }) {
                           placeholder="+91 XXXXX XXXXX"
                           className="w-full px-4 py-3.5 rounded-2xl border border-slate-100 bg-slate-50/50 text-sm outline-none focus:ring-2 focus:ring-primary-300 focus:bg-white transition" />
                       </div>
-                      <div>
-                        <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-widest mb-2 px-1">{t.step4.concern}</label>
-                        <input type="text" required disabled value={form.concern || ''}
-                          className="w-full px-4 py-3.5 rounded-2xl border border-slate-100 bg-slate-100/50 text-slate-500 text-sm outline-none cursor-not-allowed" />
-                      </div>
+
                       <div className="md:col-span-2">
                         <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-widest mb-2 px-1">{t.step4.email}</label>
                         <input type="email" required value={form.email || ''}
